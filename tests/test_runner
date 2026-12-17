@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Run all unit and integration tests
+make test
